@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "MensagemMQTT",
+    "slug": "mensagemmqtt",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./favicon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f5f1e8"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./android-icon-foreground.png",
+        "backgroundColor": "#f5f1e8"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./favicon-48.png"
+    },
+    "plugins": ["expo-sqlite"]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "mensagemmqtt",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "jest"
+  },
+  "dependencies": {
+    "buffer": "^6.0.3",
+    "expo": "~54.0.0",
+    "expo-crypto": "~15.0.7",
+    "expo-sqlite": "~16.0.0",
+    "expo-status-bar": "~3.0.8",
+    "mqtt": "^5.15.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.4",
+    "react-native-safe-area-context": "5.5.0",
+    "react-native-web": "^0.21.0"
+  },
+  "devDependencies": {
+    "@testing-library/react-native": "^13.3.3",
+    "@types/react": "^19.1.8",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.15.29",
+    "jest-expo": "~54.0.13",
+    "react-test-renderer": "19.1.0",
+    "typescript": "^5.8.3"
+  },
+  "jest": {
+    "preset": "jest-expo"
+  }
+}
